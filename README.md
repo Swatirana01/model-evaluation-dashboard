@@ -102,4 +102,4 @@ model_evaluation_dashboard/
 
 ## Author
 
-Add your name, course, department, institution and submission date here before submitting.
+swati rana
